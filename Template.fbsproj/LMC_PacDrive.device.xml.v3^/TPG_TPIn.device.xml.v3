@@ -1,0 +1,739 @@
+__V3_META__
+{
+  "objectGuid": "ee5eb03f-b828-499a-9429-d2bb76d1d616",
+  "objectTypeGuid": "225bfe47-7336-4dbc-9419-4105a7c831fa",
+  "embeddedObjectTypeGuids": [],
+  "properties": {
+    "_3S.CoDeSys.DeviceObject.DeviceProperty": "<?xml version=\"1.0\" encoding=\"utf-8\"?><Single xml:space=\"preserve\" Type=\"{cdadfc2b-8598-4621-ad56-5b1df7db910f}\" Method=\"IArchivable\"><Single Name=\"DeviceIdentification\" Type=\"{959f677a-b4e4-4930-8d88-b3b6b116d4d6}\" Method=\"IArchivable\"><Single Name=\"ModuleId\" Type=\"string\">M_ING</Single><Single Name=\"Type\" Type=\"int\">4096</Single><Single Name=\"Id\" Type=\"string\">1003 0082</Single><Single Name=\"Version\" Type=\"string\">1.86.8.6</Single><Null Name=\"BaseName\" /></Single></Single>",
+    "schneider.Automation.OEM.MSDIOManager.IOHarmonizationProperty": "<?xml version=\"1.0\" encoding=\"utf-8\"?><Single xml:space=\"preserve\" Type=\"{275991af-8cbe-452b-ad98-cb6842331ae4}\" Method=\"IArchivable\"><Single Name=\"InitialModuleName\" Type=\"string\">TPG_TPIn</Single><Single Name=\"InitialTemplate\" Type=\"string\">#X#T#D_#C</Single></Single>",
+    "schneiderAutomation.Platform.Core.ObjectProperty.AlreadyHandledObjectProperty": "<?xml version=\"1.0\" encoding=\"utf-8\"?><Single xml:space=\"preserve\" Type=\"{f34a3cea-eaf7-46ee-9371-24d10b0ab1d5}\" Method=\"IArchivable\"><List2 Name=\"PropertyList\"><Single Type=\"string\">IOHarmonizationService</Single></List2></Single>"
+  },
+  "subObjects": {}
+}
+__V3_CONTENT__
+<?xml version="1.0" encoding="utf-8"?>
+<Single xml:space="preserve" Type="{225bfe47-7336-4dbc-9419-4105a7c831fa}" Method="IArchivable">
+  <Single Name="UniqueIdGenerator" Type="string">4246</Single>
+  <Null Name="TypeList" />
+  <Single Name="NeedsBusCycle" Type="bool">False</Single>
+  <Single Name="Id" Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+    <Single Name="ModuleId" Type="string">M_ING</Single>
+    <Single Name="Type" Type="int">4096</Single>
+    <Single Name="Id" Type="string">1003 0082</Single>
+    <Single Name="Version" Type="string">1.86.8.6</Single>
+    <Null Name="BaseName" />
+  </Single>
+  <Single Name="DefaultDeviceInfo" Type="{59a90934-c888-40db-a9df-306fcf36d75c}" Method="IArchivable">
+    <Single Name="Name" Type="string">Touch Probe Inputs</Single>
+    <Single Name="Description" Type="string">-</Single>
+    <Single Name="Vendor" Type="string">Schneider Electric</Single>
+    <Single Name="OrderNumber" Type="string">-</Single>
+    <Array Name="Categories" Type="int" />
+    <Array Name="Families" Type="string" />
+    <Single Name="Custom" Type="string"></Single>
+    <Single Name="DefaultInstanceName" Type="string">TPG_TPIn</Single>
+  </Single>
+  <Single Name="DeviceParameterSet" Type="{abc12bfe-e34e-4b2c-a058-42c6e7e03a13}" Method="IArchivable">
+    <List2 Name="Params" />
+    <Single Name="LmGuid" Type="System.Guid">e191a9f3-eb50-5d6a-82e0-e26dbbfd23b0</Single>
+    <Null Name="Sections" />
+    <Single Name="InitOnOnlineChange" Type="bool">False</Single>
+    <Single Name="AlwaysMapping" Type="bool">False</Single>
+    <Null Name="EditorName" />
+    <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+    <Single Name="CreateBitChannels" Type="bool">False</Single>
+  </Single>
+  <Single Name="Disable" Type="bool">False</Single>
+  <Single Name="Exclude" Type="bool">False</Single>
+  <List Name="Connectors" Type="System.Collections.ArrayList" />
+  <Single Name="ConnectorList" Type="{52a6325f-063a-4748-86b6-ec8aa02d3232}" Method="IArchivable">
+    <List Name="InnerList" Type="System.Collections.ArrayList">
+      <Single Type="{850f737d-2abf-45f4-89c1-63ed6b29593d}" Method="IArchivable">
+        <Single Name="VisibleInterfaceName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+          <Single Name="Namespace" Type="string">local</Single>
+          <Single Name="Identifier" Type="string">PacDrive_LMC_300_400_402_600_802_902C_InterfaceName</Single>
+        </Single>
+        <Single Name="ConnectorObjectGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+        <Single Name="IsExplicit" Type="bool">False</Single>
+        <Single Name="ModuleType" Type="ushort">32774</Single>
+        <Single Name="Interface" Type="string">elau.LMCx00C</Single>
+        <Single Name="Role" Type="{6827a808-5967-49c4-a827-10f6c446e075}">Child</Single>
+        <Single Name="ConnectorId" Type="int">1</Single>
+        <Single Name="Hostpath" Type="int">-1</Single>
+        <Single Name="Adapters" Type="{1da2f14a-1c63-4268-9171-3b6869b8ccd6}" Method="IArchivable">
+          <List Name="Adapters" Type="System.Collections.ArrayList">
+            <Single Type="{6d49a564-d0d1-4914-86ee-4465387ab144}" Method="IArchivable">
+              <Single Name="AllowEmptySlot" Type="bool">True</Single>
+              <Null Name="DefaultModules" />
+              <Array Name="Modules" Type="System.Guid">
+                <Single Type="System.Guid">55ec8ef8-724c-4c14-a5ed-46ab33d7fe1d</Single>
+              </Array>
+              <Single Name="IncludeSlotNumber" Type="bool">False</Single>
+              <Single Name="StartSlotNumber" Type="uint">0</Single>
+              <Null Name="SlotNames" />
+              <Single Name="HiddenSlot" Type="bool">False</Single>
+            </Single>
+          </List>
+        </Single>
+        <Single Name="HostParameterSet" Type="{abc12bfe-e34e-4b2c-a058-42c6e7e03a13}" Method="IArchivable">
+          <List2 Name="Params">
+            <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+              <Single Name="Id" Type="uint">1</Single>
+              <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="CreateDownloadStructure" Type="bool">False</Single>
+              <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                <Null Name="FilterFlags" />
+                <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="PositionId" Type="long">4224</Single>
+                <Single Name="EditorPositionId" Type="long">4225</Single>
+                <Single Name="Description" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_M_INGBit_0_bis_71</Single>
+                  <Single Name="Default" Type="string">Bit 0 to 7 (AF)[0x0001]</Single>
+                </Single>
+                <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_NoLanguageM_INGBit0_7</Single>
+                  <Single Name="Default" Type="string">Bit0_7</Single>
+                </Single>
+                <Single Name="Identifier" Type="string">1</Single>
+                <Single Name="Type" Type="string">USINT</Single>
+              </Single>
+              <Single Name="ParamType" Type="string">std:USINT</Single>
+              <Single Name="IndexInDevDesc" Type="long">1</Single>
+            </Single>
+            <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+              <Single Name="Id" Type="uint">2</Single>
+              <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="CreateDownloadStructure" Type="bool">False</Single>
+              <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                <Null Name="FilterFlags" />
+                <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="PositionId" Type="long">4226</Single>
+                <Single Name="EditorPositionId" Type="long">4227</Single>
+                <Single Name="Description" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_M_INGBit_8_bis_152</Single>
+                  <Single Name="Default" Type="string">Bit 8 to 15 (AF)[0x0002]</Single>
+                </Single>
+                <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_NoLanguageM_INGBit8_15</Single>
+                  <Single Name="Default" Type="string">Bit8_15</Single>
+                </Single>
+                <Single Name="Identifier" Type="string">2</Single>
+                <Single Name="Type" Type="string">USINT</Single>
+              </Single>
+              <Single Name="ParamType" Type="string">std:USINT</Single>
+              <Single Name="IndexInDevDesc" Type="long">2</Single>
+            </Single>
+            <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+              <Single Name="Id" Type="uint">3</Single>
+              <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="CreateDownloadStructure" Type="bool">False</Single>
+              <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                <Null Name="FilterFlags" />
+                <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="PositionId" Type="long">4228</Single>
+                <Single Name="EditorPositionId" Type="long">4229</Single>
+                <Single Name="Description" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_M_INGBit_0_bis_153</Single>
+                  <Single Name="Default" Type="string">Bit 0 to 15 (AF)[0x0003]</Single>
+                </Single>
+                <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_NoLanguageM_INGBit0_15</Single>
+                  <Single Name="Default" Type="string">Bit0_15</Single>
+                </Single>
+                <Single Name="Identifier" Type="string">3</Single>
+                <Single Name="Type" Type="string">UINT</Single>
+              </Single>
+              <Single Name="ParamType" Type="string">std:UINT</Single>
+              <Single Name="IndexInDevDesc" Type="long">3</Single>
+            </Single>
+            <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+              <Single Name="Id" Type="uint">19</Single>
+              <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="CreateDownloadStructure" Type="bool">False</Single>
+              <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                <Null Name="FilterFlags" />
+                <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="PositionId" Type="long">4230</Single>
+                <Single Name="EditorPositionId" Type="long">4231</Single>
+                <Single Name="Description" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_M_INGObjektname19</Single>
+                  <Single Name="Default" Type="string">Object name (EF)[0x0013]</Single>
+                </Single>
+                <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_NoLanguageM_INGName</Single>
+                  <Single Name="Default" Type="string">Name</Single>
+                </Single>
+                <Single Name="Identifier" Type="string">19</Single>
+                <Single Name="Value" Type="string">''</Single>
+                <Single Name="Type" Type="string">STRING(40)</Single>
+                <Single Name="Default" Type="string">''</Single>
+              </Single>
+              <Single Name="ParamType" Type="string">std:STRING(40)</Single>
+              <Single Name="PreparedValueAccess" Type="bool">True</Single>
+              <Single Name="IndexInDevDesc" Type="long">0</Single>
+            </Single>
+            <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+              <Single Name="OnlineChangeEnable" Type="bool">True</Single>
+              <Single Name="Id" Type="uint">268435456</Single>
+              <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                <Null Name="FilterFlags" />
+                <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="PositionId" Type="long">4232</Single>
+                <Single Name="EditorPositionId" Type="long">4233</Single>
+                <Single Name="Description" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_M_INGlogische_Adresse268435456</Single>
+                  <Single Name="Default" Type="string">logic address (AD)[0x10000000]</Single>
+                </Single>
+                <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_NoLanguageM_INGLogAdr</Single>
+                  <Single Name="Default" Type="string">LogAdr</Single>
+                </Single>
+                <Single Name="Identifier" Type="string">268435456</Single>
+                <Single Name="Value" Type="string">16#06000000</Single>
+                <Single Name="Type" Type="string">DWORD</Single>
+                <Single Name="Default" Type="string">16#06000000</Single>
+              </Single>
+              <Single Name="ParamType" Type="string">std:DWORD</Single>
+              <Single Name="OnlineChangeEnabled" Type="bool">True</Single>
+              <Single Name="IndexInDevDesc" Type="long">4</Single>
+            </Single>
+            <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+              <Single Name="OnlineChangeEnable" Type="bool">True</Single>
+              <Single Name="Id" Type="uint">268435457</Single>
+              <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                <Null Name="FilterFlags" />
+                <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="PositionId" Type="long">4234</Single>
+                <Single Name="EditorPositionId" Type="long">4235</Single>
+                <Single Name="Description" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_M_INGObjekt_Typ268435457</Single>
+                  <Single Name="Default" Type="string">Object type (AD)[0x10000001]</Single>
+                </Single>
+                <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_NoLanguageM_INGObjectType</Single>
+                  <Single Name="Default" Type="string">ObjectType</Single>
+                </Single>
+                <Single Name="Identifier" Type="string">268435457</Single>
+                <Single Name="Value" Type="string">'M_ING'</Single>
+                <Single Name="Type" Type="string">STRING</Single>
+                <Single Name="Default" Type="string">'M_ING'</Single>
+              </Single>
+              <Single Name="ParamType" Type="string">std:STRING</Single>
+              <Single Name="OnlineChangeEnabled" Type="bool">True</Single>
+              <Single Name="IndexInDevDesc" Type="long">5</Single>
+            </Single>
+            <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+              <Single Name="OnlineChangeEnable" Type="bool">True</Single>
+              <Single Name="Id" Type="uint">268435459</Single>
+              <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+              <Single Name="DalaElement" Type="{87130527-d8a8-4a3f-a43d-fabaec05f356}" Method="IArchivable">
+                <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                  <List2 Name="elements">
+                    <Single Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                      <Null Name="FilterFlags" />
+                      <Single Name="PositionId" Type="long">4238</Single>
+                      <Single Name="EditorPositionId" Type="long">4239</Single>
+                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                        <Single Name="Namespace" Type="string">local</Single>
+                        <Single Name="Identifier" Type="string">Struct_VisibleName_name_Type</Single>
+                        <Single Name="Default" Type="string">udiType</Single>
+                      </Single>
+                      <Single Name="Identifier" Type="string">i_Type</Single>
+                      <Single Name="Value" Type="string">0</Single>
+                      <Single Name="Type" Type="string">UDINT</Single>
+                      <Single Name="Default" Type="string">0</Single>
+                    </Single>
+                    <Single Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                      <Null Name="FilterFlags" />
+                      <Single Name="PositionId" Type="long">4240</Single>
+                      <Single Name="EditorPositionId" Type="long">4241</Single>
+                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                        <Single Name="Namespace" Type="string">local</Single>
+                        <Single Name="Identifier" Type="string">Struct_VisibleName_name_Instance</Single>
+                        <Single Name="Default" Type="string">udiInstance</Single>
+                      </Single>
+                      <Single Name="Identifier" Type="string">i_Instance</Single>
+                      <Single Name="Value" Type="string">0</Single>
+                      <Single Name="Type" Type="string">UDINT</Single>
+                      <Single Name="Default" Type="string">0</Single>
+                    </Single>
+                    <Single Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                      <Null Name="FilterFlags" />
+                      <Single Name="PositionId" Type="long">4242</Single>
+                      <Single Name="EditorPositionId" Type="long">4243</Single>
+                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                        <Single Name="Namespace" Type="string">local</Single>
+                        <Single Name="Identifier" Type="string">Struct_VisibleName_name_udiParameterId_</Single>
+                        <Single Name="Default" Type="string">udiParameterId</Single>
+                      </Single>
+                      <Single Name="Identifier" Type="string">i_udiParameterId</Single>
+                      <Single Name="Value" Type="string">0</Single>
+                      <Single Name="Type" Type="string">UDINT</Single>
+                      <Single Name="Default" Type="string">0</Single>
+                    </Single>
+                  </List2>
+                </Single>
+                <Null Name="FilterFlags" />
+                <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                <Single Name="PositionId" Type="long">4236</Single>
+                <Single Name="EditorPositionId" Type="long">4237</Single>
+                <Single Name="Description" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_M_INGerweiterte_logische_Adresse268435459</Single>
+                  <Single Name="Default" Type="string">extended logic address (AD)[0x10000003]</Single>
+                </Single>
+                <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">parameter_name_NoLanguageM_INGstLogicalAddress</Single>
+                  <Single Name="Default" Type="string">stLogicalAddress</Single>
+                </Single>
+                <Single Name="Identifier" Type="string">268435459</Single>
+                <Single Name="TypeName" Type="string">ST_LogicalAddress</Single>
+                <Single Name="LmStructTypeGuid" Type="System.Guid">45fe6de1-82de-5ea9-9c69-63581043ab7a</Single>
+              </Single>
+              <Single Name="ParamType" Type="string">localTypes:ST_LogicalAddress</Single>
+              <Single Name="OnlineChangeEnabled" Type="bool">True</Single>
+              <Single Name="IndexInDevDesc" Type="long">6</Single>
+            </Single>
+          </List2>
+          <Single Name="LmGuid" Type="System.Guid">7fe83fce-189b-58d6-937a-74037e48fa5b</Single>
+          <Null Name="Sections" />
+          <Single Name="InitOnOnlineChange" Type="bool">False</Single>
+          <Single Name="AlwaysMapping" Type="bool">False</Single>
+          <Null Name="EditorName" />
+          <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+          <Single Name="CreateBitChannels" Type="bool">False</Single>
+        </Single>
+        <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+        <Single Name="DriverInfo" Type="{4f958885-8d0a-4b58-83b6-29cfd1c9cfca}" Method="IArchivable">
+          <List Name="RequiredLibs" Type="System.Collections.ArrayList">
+            <Single Type="{94d8f601-f8e4-4aaa-8f48-f3c3ec33bec1}" Method="IArchivable">
+              <Single Name="LibName" Type="string">SystemConfiguration</Single>
+              <Single Name="Vendor" Type="string">Schneider Electric</Single>
+              <Single Name="Version" Type="string">1.86.8.1</Single>
+              <Single Name="Identifier" Type="string">SystemConfiguration1_86_8_1Schneider_Electric</Single>
+              <List Name="FbInstances" Type="System.Collections.ArrayList">
+                <Single Type="{1a6d9caa-30e2-4c6c-aa84-7bcee3627153}" Method="IArchivable">
+                  <Single Name="FbName" Type="string">M_ING_PLC</Single>
+                  <Single Name="BaseName" Type="string">$(DeviceName)</Single>
+                  <Single Name="Instance" Type="{47edf8ea-3f84-452c-b998-e18f878578d3}" Method="IArchivable">
+                    <Single Name="CreateVariable" Type="bool">True</Single>
+                    <Single Name="Variable" Type="string">TPG_TPIn</Single>
+                  </Single>
+                  <Single Name="InitMethod" Type="string">M_ING_PLCInit</Single>
+                  <List Name="CyclicCalls" Type="System.Collections.ArrayList" />
+                  <Single Name="Location" Type="{4da2c5bd-5291-436b-b8b0-6a4480112db7}">GVL</Single>
+                  <Single Name="FbNameDiag" Type="string">M_ING_PLC</Single>
+                  <Single Name="PositionId" Type="long">4223</Single>
+                </Single>
+              </List>
+              <Single Name="PlaceHolderLib" Type="string">SystemConfiguration</Single>
+              <Single Name="loadAsSystemLibrary" Type="bool">True</Single>
+              <Single Name="IsDiagnosisLib" Type="bool">False</Single>
+              <Single Name="AddedByAP" Type="bool">False</Single>
+              <Single Name="Client" Type="string"></Single>
+            </Single>
+          </List>
+          <Null Name="RequiredTasks" />
+          <Single Name="NeedsBusCycle" Type="bool">False</Single>
+          <Single Name="BusCycleTask" Type="string"></Single>
+          <Single Name="IoApp" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+          <Single Name="IoAppSet" Type="bool">False</Single>
+          <Array Name="PositionIds" Type="long">fBAAAAAAAAB9EAAAAAAAAH4QAAAAAAAA</Array>
+          <Single Name="UseSlowestTask" Type="bool">False</Single>
+          <Single Name="NeedsBusCycleBeforeRead" Type="bool">False</Single>
+          <Single Name="GenerateForceVariables" Type="bool">False</Single>
+          <Single Name="EnableDiagnosis" Type="bool">False</Single>
+          <Single Name="AdditionalParameterSetting" Type="uint">0</Single>
+          <Single Name="ShowWarningsAsErrors" Type="bool">False</Single>
+          <Single Name="DiagnosisCheckboxMode" Type="{96a7290c-b036-44e1-a965-c279cddf134b}">Enabled</Single>
+          <Single Name="SkipOverlapCheck" Type="bool">False</Single>
+          <Single Name="SymbolicAccessMode" Type="{866ccdec-84a7-4590-aeab-383c7bd79437}">Disabled</Single>
+          <Single Name="DeviceScanSupported" Type="bool">False</Single>
+          <Single Name="DeviceNominateSupported" Type="bool">False</Single>
+          <Single Name="DeviceIdentifySupported" Type="bool">False</Single>
+          <Single Name="DeviceUploadDescriptionSupported" Type="bool">False</Single>
+          <Single Name="UpdateIOsInStop" Type="bool">False</Single>
+          <Single Name="StopResetBehaviourSetting" Type="{f333ad6d-dc68-4baa-a3a3-20be74eb2e18}">KeepCurrentValues</Single>
+          <Single Name="StopResetBehaviourUserProgram" Type="string"></Single>
+          <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+          <Single Name="PlcAlwaysMapping" Type="bool">False</Single>
+          <Single Name="PlCAlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+        </Single>
+        <List Name="CustomItems" Type="{7d23305a-7bb9-46e6-b58b-01ea5694add1}" />
+        <Single Name="ModuleId" Type="int">-1</Single>
+        <Null Name="IoUpdateTask" />
+        <List Name="AdditionalInterfaces" Type="System.Collections.ArrayList" />
+        <List Name="Constraints" Type="System.Collections.ArrayList" />
+        <Single Name="hideInStatusPage" Type="bool">False</Single>
+        <Single Name="updateAllowed" Type="bool">True</Single>
+        <Single Name="fixedInputAddress" Type="string"></Single>
+        <Single Name="fixedOutputAddress" Type="string"></Single>
+        <Single Name="DownloadParamsDevDescOrder" Type="bool">False</Single>
+        <List Name="AllowOnlyDevices" Type="System.Collections.ArrayList" />
+        <Single Name="InitialStatusFlag" Type="uint">1</Single>
+        <Single Name="UseBlobInitConst" Type="bool">False</Single>
+        <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+        <Single Name="ConnectorGroup" Type="uint">0</Single>
+        <Array Name="AllowedPages" Type="string">
+          <Single Type="string">ParameterEditor</Single>
+        </Array>
+        <Single Name="AlwaysMapping" Type="bool">False</Single>
+        <Single Name="Client" Type="string"></Single>
+        <Single Name="MaxInputSize" Type="uint">0</Single>
+        <Single Name="MaxOutputSize" Type="uint">0</Single>
+        <Single Name="MaxInOutputSize" Type="uint">0</Single>
+        <Single Name="ClientTypeGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+        <Single Name="ClientConnectorInterface" Type="string"></Single>
+        <Single Name="ClientConnectorId" Type="int">-1</Single>
+        <Single Name="AlwaysMappingDisabled" Type="bool">False</Single>
+      </Single>
+      <Single Type="{850f737d-2abf-45f4-89c1-63ed6b29593d}" Method="IArchivable">
+        <Single Name="VisibleInterfaceName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+          <Single Name="Namespace" Type="string">local</Single>
+          <Single Name="Identifier" Type="string">Touch_Probe_Inputs_InterfaceName</Single>
+        </Single>
+        <Single Name="ConnectorObjectGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+        <Single Name="IsExplicit" Type="bool">False</Single>
+        <Single Name="ModuleType" Type="ushort">49158</Single>
+        <Single Name="Interface" Type="string">elau.M_ING</Single>
+        <Single Name="Role" Type="{6827a808-5967-49c4-a827-10f6c446e075}">Parent</Single>
+        <Single Name="ConnectorId" Type="int">2</Single>
+        <Single Name="Hostpath" Type="int">1</Single>
+        <Single Name="Adapters" Type="{1da2f14a-1c63-4268-9171-3b6869b8ccd6}" Method="IArchivable">
+          <List Name="Adapters" Type="System.Collections.ArrayList">
+            <Single Type="{3f828f0b-c67b-430a-8c93-1e9bc324df64}" Method="IArchivable">
+              <List Name="Modules" Type="System.Collections.ArrayList" />
+              <Single Name="MaxDevices" Type="int">255</Single>
+              <Single Name="SupportPlaceholderObjects" Type="bool">False</Single>
+            </Single>
+            <Single Type="{48ed2d53-8733-46f1-bf62-13f190518ba8}" Method="IArchivable">
+              <Array Name="DefaultModules" Type="{05ee0b98-6639-4276-bc32-b75578b819ef}">
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_0</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_1</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_2</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_3</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_4</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_5</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_6</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_7</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_8</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_9</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_10</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_11</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_12</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_13</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_14</Single>
+                </Single>
+                <Single Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+                  <Single Name="ModuleId" Type="string">M_IN1</Single>
+                  <Single Name="Type" Type="int">4096</Single>
+                  <Single Name="Id" Type="string">1003 0082</Single>
+                  <Single Name="Version" Type="string">1.86.8.6</Single>
+                  <Single Name="BaseName" Type="string">TP_15</Single>
+                </Single>
+              </Array>
+              <Array Name="Modules" Type="System.Guid">
+                <Single Type="System.Guid">2b9f00db-6802-422d-a433-ec8feb5a4abc</Single>
+                <Single Type="System.Guid">6e13bdbf-298f-4065-8135-6cbbdc3cc69a</Single>
+                <Single Type="System.Guid">ac872f0c-ee43-4b18-9aa7-b9a494cca093</Single>
+                <Single Type="System.Guid">2ec003e3-0361-4484-88ec-a028dddcc1de</Single>
+                <Single Type="System.Guid">37696404-aec8-4ebf-aa37-97bd24c8c0ee</Single>
+                <Single Type="System.Guid">8b439807-20fb-45f3-afa0-180672118fce</Single>
+                <Single Type="System.Guid">af8e5479-e33c-4623-bdb2-51d5a653a08d</Single>
+                <Single Type="System.Guid">437c855b-d293-4f6e-9bd5-6bac85614dbb</Single>
+                <Single Type="System.Guid">24767e4d-8e06-4378-b4cd-b5575da7f4aa</Single>
+                <Single Type="System.Guid">95ad26bf-2e1a-4894-ba17-64038607d1a4</Single>
+                <Single Type="System.Guid">bb88ec76-b32c-4225-921c-cedecdce6ce5</Single>
+                <Single Type="System.Guid">12bd236e-3852-42cc-9a93-0d0567d3766c</Single>
+                <Single Type="System.Guid">80fe7dac-e1f3-4587-9b32-003d25053a89</Single>
+                <Single Type="System.Guid">bd64a9e5-a8be-4519-9403-78ca328122ea</Single>
+                <Single Type="System.Guid">af7030c7-2b4f-4644-ba06-b683c2ad8751</Single>
+                <Single Type="System.Guid">c834bfc9-e68d-4503-a07c-964016ce449f</Single>
+              </Array>
+            </Single>
+          </List>
+        </Single>
+        <Single Name="HostParameterSet" Type="{abc12bfe-e34e-4b2c-a058-42c6e7e03a13}" Method="IArchivable">
+          <List2 Name="Params" />
+          <Single Name="LmGuid" Type="System.Guid">d7b22125-3e7b-54e9-93d3-f4a1ef7b6d9c</Single>
+          <Null Name="Sections" />
+          <Single Name="InitOnOnlineChange" Type="bool">False</Single>
+          <Single Name="AlwaysMapping" Type="bool">False</Single>
+          <Null Name="EditorName" />
+          <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+          <Single Name="CreateBitChannels" Type="bool">False</Single>
+        </Single>
+        <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+        <Single Name="DriverInfo" Type="{4f958885-8d0a-4b58-83b6-29cfd1c9cfca}" Method="IArchivable">
+          <List Name="RequiredLibs" Type="System.Collections.ArrayList" />
+          <Null Name="RequiredTasks" />
+          <Single Name="NeedsBusCycle" Type="bool">False</Single>
+          <Single Name="BusCycleTask" Type="string"></Single>
+          <Single Name="IoApp" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+          <Single Name="IoAppSet" Type="bool">False</Single>
+          <Array Name="PositionIds" Type="long">lBAAAAAAAACVEAAAAAAAAJYQAAAAAAAA</Array>
+          <Single Name="UseSlowestTask" Type="bool">False</Single>
+          <Single Name="NeedsBusCycleBeforeRead" Type="bool">False</Single>
+          <Single Name="GenerateForceVariables" Type="bool">False</Single>
+          <Single Name="EnableDiagnosis" Type="bool">False</Single>
+          <Single Name="AdditionalParameterSetting" Type="uint">0</Single>
+          <Single Name="ShowWarningsAsErrors" Type="bool">False</Single>
+          <Single Name="DiagnosisCheckboxMode" Type="{96a7290c-b036-44e1-a965-c279cddf134b}">Enabled</Single>
+          <Single Name="SkipOverlapCheck" Type="bool">False</Single>
+          <Single Name="SymbolicAccessMode" Type="{866ccdec-84a7-4590-aeab-383c7bd79437}">Disabled</Single>
+          <Single Name="DeviceScanSupported" Type="bool">False</Single>
+          <Single Name="DeviceNominateSupported" Type="bool">False</Single>
+          <Single Name="DeviceIdentifySupported" Type="bool">False</Single>
+          <Single Name="DeviceUploadDescriptionSupported" Type="bool">False</Single>
+          <Single Name="UpdateIOsInStop" Type="bool">False</Single>
+          <Single Name="StopResetBehaviourSetting" Type="{f333ad6d-dc68-4baa-a3a3-20be74eb2e18}">KeepCurrentValues</Single>
+          <Single Name="StopResetBehaviourUserProgram" Type="string"></Single>
+          <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+          <Single Name="PlcAlwaysMapping" Type="bool">False</Single>
+          <Single Name="PlCAlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+        </Single>
+        <List Name="CustomItems" Type="{7d23305a-7bb9-46e6-b58b-01ea5694add1}" />
+        <Single Name="ModuleId" Type="int">-1</Single>
+        <Null Name="IoUpdateTask" />
+        <List Name="AdditionalInterfaces" Type="System.Collections.ArrayList" />
+        <List Name="Constraints" Type="System.Collections.ArrayList">
+          <Single Type="{a634937e-e915-467d-9324-96cf67e2f426}" Method="IArchivable">
+            <Single Name="devIdent" Type="{959f677a-b4e4-4930-8d88-b3b6b116d4d6}" Method="IArchivable">
+              <Single Name="ModuleId" Type="string">M_IN1</Single>
+              <Single Name="Type" Type="int">4096</Single>
+              <Single Name="Id" Type="string">1003 0082</Single>
+              <Single Name="Version" Type="string">1.86.8.6</Single>
+              <Single Name="BaseName" Type="string">$(DeviceName)</Single>
+            </Single>
+            <Single Name="MaxNumber" Type="uint">16</Single>
+            <Single Name="CheckRecursive" Type="bool">False</Single>
+          </Single>
+        </List>
+        <Single Name="hideInStatusPage" Type="bool">False</Single>
+        <Single Name="updateAllowed" Type="bool">True</Single>
+        <Single Name="fixedInputAddress" Type="string"></Single>
+        <Single Name="fixedOutputAddress" Type="string"></Single>
+        <Single Name="DownloadParamsDevDescOrder" Type="bool">False</Single>
+        <List Name="AllowOnlyDevices" Type="System.Collections.ArrayList" />
+        <Single Name="InitialStatusFlag" Type="uint">1</Single>
+        <Single Name="UseBlobInitConst" Type="bool">False</Single>
+        <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+        <Single Name="ConnectorGroup" Type="uint">0</Single>
+        <Array Name="AllowedPages" Type="string" />
+        <Single Name="AlwaysMapping" Type="bool">False</Single>
+        <Single Name="Client" Type="string"></Single>
+        <Single Name="MaxInputSize" Type="uint">0</Single>
+        <Single Name="MaxOutputSize" Type="uint">0</Single>
+        <Single Name="MaxInOutputSize" Type="uint">0</Single>
+        <Single Name="ClientTypeGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+        <Single Name="ClientConnectorInterface" Type="string"></Single>
+        <Single Name="ClientConnectorId" Type="int">-1</Single>
+        <Single Name="AlwaysMappingDisabled" Type="bool">False</Single>
+      </Single>
+    </List>
+  </Single>
+  <Single Name="Attributes" Type="{1fdbedd8-b518-4ebd-99df-805f2f77c071}" Method="IArchivable">
+    <Dictionary Type="System.Collections.Hashtable" Name="Attributes" />
+  </Single>
+  <Single Name="CommunicationSettings" Type="{58f2b04d-505d-4589-9fcf-0ec83491f9b2}" Method="IArchivable">
+    <Single Name="SaveLocally" Type="bool">False</Single>
+    <Single Name="CommunicationSettingFilter" Type="int">1</Single>
+    <Single Name="CommunicationSettingSorting" Type="int">0</Single>
+    <Single Name="TrackingMode" Type="int">5</Single>
+    <Single Name="GatewayGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+    <Null Name="Address" />
+    <Single Name="PromptAtLogin" Type="bool">False</Single>
+    <Single Name="SimulationMode" Type="bool">False</Single>
+    <Single Name="SecureOnlineMode" Type="bool">False</Single>
+    <Single Name="SecureOnlineModeExplicitelySet" Type="bool">False</Single>
+    <Single Name="Name" Type="string"></Single>
+    <Single Name="MonitoringIntervalMsec" Type="int">200</Single>
+    <Null Name="ScanInformation" />
+    <Single Name="IsCommunicationEncrypted" Type="bool">True</Single>
+    <Single Name="IsDefaultNameTrackingFromScanActive" Type="bool">False</Single>
+  </Single>
+  <Single Name="IoProviderBase" Type="{848f25ec-eecf-4290-8329-7f6500fd2e0f}" Method="IArchivable">
+    <Array Name="UserBaseAddress" Type="string">
+      <Null />
+      <Null />
+      <Null />
+    </Array>
+  </Single>
+  <Single Name="GuidBusCycleTask" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+  <Single Name="DriverInfo" Type="{4f958885-8d0a-4b58-83b6-29cfd1c9cfca}" Method="IArchivable">
+    <List Name="RequiredLibs" Type="System.Collections.ArrayList" />
+    <Null Name="RequiredTasks" />
+    <Single Name="NeedsBusCycle" Type="bool">False</Single>
+    <Single Name="BusCycleTask" Type="string"></Single>
+    <Single Name="IoApp" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+    <Single Name="IoAppSet" Type="bool">False</Single>
+    <Array Name="PositionIds" Type="long">eRAAAAAAAAB6EAAAAAAAAHsQAAAAAAAA</Array>
+    <Single Name="UseSlowestTask" Type="bool">False</Single>
+    <Single Name="NeedsBusCycleBeforeRead" Type="bool">False</Single>
+    <Single Name="GenerateForceVariables" Type="bool">False</Single>
+    <Single Name="EnableDiagnosis" Type="bool">False</Single>
+    <Single Name="AdditionalParameterSetting" Type="uint">0</Single>
+    <Single Name="ShowWarningsAsErrors" Type="bool">False</Single>
+    <Single Name="DiagnosisCheckboxMode" Type="{96a7290c-b036-44e1-a965-c279cddf134b}">Enabled</Single>
+    <Single Name="SkipOverlapCheck" Type="bool">False</Single>
+    <Single Name="SymbolicAccessMode" Type="{866ccdec-84a7-4590-aeab-383c7bd79437}">Disabled</Single>
+    <Single Name="DeviceScanSupported" Type="bool">False</Single>
+    <Single Name="DeviceNominateSupported" Type="bool">False</Single>
+    <Single Name="DeviceIdentifySupported" Type="bool">False</Single>
+    <Single Name="DeviceUploadDescriptionSupported" Type="bool">False</Single>
+    <Single Name="UpdateIOsInStop" Type="bool">False</Single>
+    <Single Name="StopResetBehaviourSetting" Type="{f333ad6d-dc68-4baa-a3a3-20be74eb2e18}">KeepCurrentValues</Single>
+    <Single Name="StopResetBehaviourUserProgram" Type="string"></Single>
+    <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+    <Single Name="PlcAlwaysMapping" Type="bool">False</Single>
+    <Single Name="PlCAlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+  </Single>
+  <List Name="CustomItems" Type="{7d23305a-7bb9-46e6-b58b-01ea5694add1}" />
+  <Single Name="IoConfigGlobalsGuid" Type="System.Guid">ca4eca89-1388-58e5-9813-59c979711918</Single>
+  <Single Name="IoConfigGlobalsMappingGuid" Type="System.Guid">0390183c-311f-54f3-a3d6-3d1ccca18592</Single>
+  <Single Name="IoConfigVarConfigGuid" Type="System.Guid">0bfd2484-b2f4-5e59-a60b-74bd9e99006e</Single>
+  <Single Name="IoConfigErrorPouGuid" Type="System.Guid">cac8e046-0211-583b-93ae-389908e5916d</Single>
+  <Single Name="ModuleId" Type="int">-1</Single>
+  <Null Name="IoUpdateTask" />
+  <Array Name="FunctionalChildren" Type="System.Guid" />
+  <Null Name="UserManagement" />
+  <Null Name="RightsManagement" />
+  <Single Name="showParamsInDevDescOrder" Type="bool">True</Single>
+  <Single Name="fixedInputAddress" Type="string"></Single>
+  <Single Name="fixedOutputAddress" Type="string"></Single>
+  <Single Name="HostObjectGuid" Type="System.Guid">55ec8ef8-724c-4c14-a5ed-46ab33d7fe1d</Single>
+  <Single Name="DownloadParamsDevDescOrder" Type="bool">False</Single>
+  <Single Name="CreateBitChannels" Type="bool">False</Single>
+  <Null Name="AdditionalStringTable" />
+  <Null Name="OnlineHelpUrl" />
+  <Single Name="InteractiveLoginMode" Type="int">-1</Single>
+  <Single Name="UseDeviceApplicationStructure" Type="bool">False</Single>
+  <Single Name="AllowSymbolicVarAccessInSyncWithIecCycle" Type="bool">False</Single>
+  <Single Name="LogicalDeviceList" Type="{ec1f8a3a-98c6-404c-883e-ce9e54b42542}" Method="IArchivable">
+    <List Name="InnerList" Type="System.Collections.ArrayList" />
+  </Single>
+  <Single Name="LogicalLanguageModelPositionId" Type="long">-1</Single>
+  <List Name="SupportedLogicalBusSystems" Type="System.Collections.ArrayList" />
+  <Single Name="MappingPossible" Type="bool">False</Single>
+  <Single Name="HidePropertiesDialog" Type="bool">False</Single>
+  <Null Name="PlaceholderResolution" />
+  <Null Name="RedirectedPlaceholderResolution" />
+</Single>

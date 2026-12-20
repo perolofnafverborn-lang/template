@@ -1,0 +1,51 @@
+__V3_META__
+{
+  "objectGuid": "ff7b0fbe-fb84-41fa-846c-2210752a3341",
+  "objectTypeGuid": "ae1de277-a207-4a28-9efb-456c06bd52f3",
+  "embeddedObjectTypeGuids": [],
+  "properties": {
+    "schneiderAutomation.Platform.Core.ObjectProperty.AlreadyHandledObjectProperty": "<?xml version=\"1.0\" encoding=\"utf-8\"?><Single xml:space=\"preserve\" Type=\"{f34a3cea-eaf7-46ee-9371-24d10b0ab1d5}\" Method=\"IArchivable\"><List2 Name=\"PropertyList\"><Single Type=\"string\">ExternalEventsServices</Single></List2></Single>"
+  },
+  "subObjects": {}
+}
+__V3_CONTENT__
+<?xml version="1.0" encoding="utf-8"?>
+<Single xml:space="preserve" Type="{ae1de277-a207-4a28-9efb-456c06bd52f3}" Method="IArchivable">
+  <Single Name="StackSize" Type="uint">0</Single>
+  <Single Name="UseConfigurableStackSize" Type="bool">False</Single>
+  <List Name="TaskConfigurationList" Type="{75fc8bb3-c744-4e99-b6eb-bb2796e19500}" />
+  <List Name="SystemEventList" Type="{7be1d5a4-d68c-4bc6-a7e5-e42a0ab42a09}" />
+  <Null Name="ExternalEventList" />
+  <Single Name="enum_guid" Type="System.Guid">038ef944-9e4f-50b2-8948-e374175db376</Single>
+  <Single Name="jitter_distribution_guid" Type="System.Guid">d55f7030-24fc-52ac-be75-39c0f25a2b0d</Single>
+  <Single Name="task_struct_guid" Type="System.Guid">493a23cc-ef5f-51ff-bd34-5d6a4a958c2e</Single>
+  <Single Name="task_config_info_guid" Type="System.Guid">4dfc774c-8073-58c5-b72a-939505095837</Single>
+  <Single Name="task_global_vars_guid" Type="System.Guid">6ebfdc0b-3065-5c7d-bd6c-8b5a5a91e332</Single>
+  <Single Name="setup_call_pou_guid" Type="System.Guid">f77346b2-1068-5cc3-bf45-69b143e3fc63</Single>
+  <Single Name="sys_setup_pou_guid" Type="System.Guid">c513dcf2-f040-5c3b-a84a-ae3d7addaf43</Single>
+  <Single Name="profiler_global_vars_guid" Type="System.Guid">728fb1c5-d63e-5990-8c9b-ec2ca981e2fe</Single>
+  <Single Name="profiler_init_code_guid" Type="System.Guid">79ff7355-c9a0-548f-8879-41ae3ba60809</Single>
+  <Single Name="profiler_cycle_code_guid" Type="System.Guid">85b792f7-af50-59c9-83d4-614ac5de6cd4</Single>
+  <Single Name="profiler_fb_guid" Type="System.Guid">b2e7bc52-7708-51b1-beb3-bf04e5faf3eb</Single>
+  <Single Name="profiler_method_reset_guid" Type="System.Guid">ad81c413-1e17-55ed-8480-c657a373ec1b</Single>
+  <Single Name="profiler_method_starttiming_guid" Type="System.Guid">f67a2a5f-191f-58aa-8ea9-719286c51f7e</Single>
+  <Single Name="profiler_method_stoptiming_guid" Type="System.Guid">4be4359f-b1ef-5108-83ae-4cc6a8f6c82c</Single>
+  <Single Name="profiler_iectaskgetprofiling_guid" Type="System.Guid">adcb96ad-311a-5a20-841f-432bf4f063ef</Single>
+  <Null Name="alSysEventList" />
+  <List2 Name="alTaskGroups">
+    <Single Type="{609a42d4-f974-4041-8548-f80e229ca5ed}" Method="IArchivable">
+      <Single Name="Groupname" Type="string">IEC-Tasks</Single>
+      <Single Name="Core" Type="int">-2</Single>
+      <Single Name="DefaultGroup" Type="bool">True</Single>
+      <Single Name="Editable" Type="bool">False</Single>
+    </Single>
+  </List2>
+  <Single Name="sysevents_global_vars_guid" Type="System.Guid">4caaa704-fd5f-5b52-9e58-00b9d6c1e53b</Single>
+  <Single Name="sysevents_functionsblock_guid" Type="System.Guid">b6ac35bc-4442-58ec-95c5-241fba4c4489</Single>
+  <Single Name="sysevents_fbinit_method_guid" Type="System.Guid">92089395-200f-56fa-8b0f-114eb5b1a738</Single>
+  <Single Name="sysevents_fbexit_method_guid" Type="System.Guid">7cc54625-00ae-5d08-b373-a96b52266520</Single>
+  <Single Name="sysevents_eventcallback_method_guid" Type="System.Guid">d8a46958-0794-59ad-90e4-cfdaff4f0e7c</Single>
+  <Single Name="sysevents_resetget_property_guid" Type="System.Guid">305f9b4f-ee54-5d8f-ac6a-4e6c79e14a56</Single>
+  <Array Name="parent_tasks" Type="System.Guid" />
+  <Single Name="device_app" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+</Single>
