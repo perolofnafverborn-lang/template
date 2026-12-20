@@ -16,4 +16,4 @@ __IMPLEMENTATION__
 
 //Cusdtom machine
 
-iTemp := 21;
+iTemp := 101;
